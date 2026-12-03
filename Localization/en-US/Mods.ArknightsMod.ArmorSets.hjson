@@ -1,3 +1,8 @@
+Talulah: {
+	SetEffect: "[c/beebff:Set]: Increases melee damage by 1%"
+	SetBonus: 1% increased melee damage
+}
+
 Astesia: {
 	HeadName: Astesia's Helmet
 	HelmetEffect: "[c/beebff:Helmet]: While enemies are nearby, gain +5% melee attack speed every 20s (up to +25%); expires 5s after no enemies remain"

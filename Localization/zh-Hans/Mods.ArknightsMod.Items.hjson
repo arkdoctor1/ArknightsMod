@@ -4401,3 +4401,22 @@ RosmontisSwordShield: {
 	DisplayName: 迷迭香的剑盾
 	// Tooltip: A sword and shield used by Rosmontis
 }
+
+TalulahHead: {
+	DisplayName: 塔露拉的头套
+	Tooltip: ""
+}
+
+TalulahBody: {
+	DisplayName: 塔露拉的上衣
+	Tooltip: ""
+}
+
+TalulahLegs: {
+	DisplayName: 塔露拉的下装
+	Tooltip: ""
+}
+
+TalulahHeadSet.Tooltip: ""
+TalulahBodySet.Tooltip: ""
+TalulahLegsSet.Tooltip: ""

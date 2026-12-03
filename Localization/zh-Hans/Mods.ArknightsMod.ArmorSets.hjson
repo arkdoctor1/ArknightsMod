@@ -1,3 +1,8 @@
+Talulah: {
+	SetEffect: "[c/beebff:套装效果]：近战伤害提高1%"
+	SetBonus: 近战伤害提高1%
+}
+
 Astesia: {
 	HeadName: 星极的头盔
 	HelmetEffect: "[c/beebff:头盔效果]：附近有敌人时，每20秒近战攻击速度+5%，最多通过该效果+25%；附近无敌人超过5秒失效"

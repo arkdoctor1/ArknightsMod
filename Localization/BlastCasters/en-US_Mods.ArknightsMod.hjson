@@ -25,6 +25,32 @@ Items: {
 			Uses gel; scales with ranged damage
 			'''
 	}
+
+	TalulahBody: {
+		DisplayName: Talulah Body
+		Tooltip: ""
+	}
+
+	TalulahBodySet.Tooltip: ""
+
+	TalulahDefault: {
+		DisplayName: Talulah Default
+		Tooltip: ""
+	}
+
+	TalulahHead: {
+		DisplayName: Talulah Head
+		Tooltip: ""
+	}
+
+	TalulahHeadSet.Tooltip: ""
+
+	TalulahLegs: {
+		DisplayName: Talulah Legs
+		Tooltip: ""
+	}
+
+	TalulahLegsSet.Tooltip: ""
 }
 
 BlastCasterText: {

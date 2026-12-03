@@ -25,6 +25,32 @@ Items: {
 			消耗凝胶，受远程伤害加成
 			'''
 	}
+
+	TalulahBody: {
+		// DisplayName: Talulah Body
+		// Tooltip: ""
+	}
+
+	// TalulahBodySet.Tooltip: ""
+
+	TalulahDefault: {
+		// DisplayName: Talulah Default
+		// Tooltip: ""
+	}
+
+	TalulahHead: {
+		// DisplayName: Talulah Head
+		// Tooltip: ""
+	}
+
+	// TalulahHeadSet.Tooltip: ""
+
+	TalulahLegs: {
+		// DisplayName: Talulah Legs
+		// Tooltip: ""
+	}
+
+	// TalulahLegsSet.Tooltip: ""
 }
 
 BlastCasterText: {
